@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+vectorstore/
+mlruns/
+data/
+*.pyc
+.DS_Store git add .
+mlflow.db
+model.p
